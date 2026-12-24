@@ -54,8 +54,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.gnome.org/sources/gnome-nibbles/4.6/gnome-nibbles-4.6.2.tar.xz",
-                    "sha256": "893c0970b073e12f1638fbbd51067a1ceb4bd56f6028bac5aeab8b94bdb6f913",
+                    "url": "https://download.gnome.org/sources/gnome-nibbles/4.6/gnome-nibbles-4.6.3.tar.xz",
+                    "sha256": "50ebfa9536e87dfeb8b47dd2f9f906f0adc103f245f7bf811b871765c5814449",
                     "x-checker-data": {
                         "is-main-source": true,
                         "type": "gnome",
